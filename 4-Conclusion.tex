@@ -1,0 +1,19 @@
+\section{Future work}
+Several natural extensions of this work can be explored to further improve model fidelity, scalability and physical relevance.
+
+First, the current work focused exclusively on two dimensional projected maps. Extending the generative framework to operate directly on the three dimensional volumes would allow the models to capture fully volumetric structures present in cosmological fields. Such an extension can be achieved by making use of 3D operators such as the 3D convolution.
+
+Secondly, the generative models were not explicitly conditioned on the redshift parameter. Incorporating the redshift as an additional conditioning variable, for example through FiLM layers, would enable the models to also learn the temporal evolution of astrophysical fields and generate outputs at arbitrary cosmic times.
+
+Third, while the SI models employed in this work demonstrated strong performance, sample generation required a relatively large number of integration steps. Future work could investigate strategies inspired by diffusion models such as adaptive step size integration or higher order solvers to reduce the number of required steps while maintaining sample quality.
+
+Finally, additional architectural and training modifications could be explored to further improve absolute scale recovery and small scale accuracy. These include incorporating explicit regularization terms on the velocity and score functions, exploring alternative conditioning mechanisms and integrating physically motivated constraints into the training objective.
+
+\section{Conclusion}
+This work investigated the use of modern generated models as fast surrogates for cosmological simulations with a particular focus on field-level generation of astrophysical quantities. Using data from the CAMELS Multifield Dataset, two classes of models were trained, GAN models and SI models.
+
+The results demonstrate that SI models can be successfully applied to the generation of astrophysical fields addressing the first research question posed in this work. Qualitative evaluations showed that SI generated fields reproduce coherent large scale structures that are aligned with the ground truth data across all tested target fields. Quantitative analysis using power spectra further indicated that the SI models are able to capture large scale correlations similar to GAN approaches while maintaining accuracy at smaller scales.
+
+A direct comparison between SI and GAN models revealed a number of tradeoffs. While GANs benefit from fast feed forward sampling they were observed to suffer from decreased small scale details and earlier divergence in power spectra. In contrast, the SI model exhibited more stable training behaviour, improved small scale power spectra agreement and smaller deviations when comparing absolute scale residuals. These findings suggest that SI models provide a robust and competitive alternative to adversarial approaches for cosmological field generation.
+
+This conclusion is further supported by recent work in the literature. In particular, Horowitz et al. introduced ``BaryonBridge: Stochastic Interpolant Model for Fast Hydrodynamical Simulations'' in which SI Models are employed to generate baryonic fields conditioned on dark matter simulations \parencite{horowitz2025baryonbridgestochasticinterpolantmodel}. Their results demonstrate that SI models can achieve high fidelity field level generation. This provides independent validation that SI models are a promising approach for accelerating cosmological simulations.

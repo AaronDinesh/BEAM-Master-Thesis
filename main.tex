@@ -1,0 +1,46 @@
+\documentclass[11pt,titlepage]{report}
+\usepackage{Preamble}
+
+\begin{document}
+
+\begin{titlepage}
+    \newgeometry{margin=3cm}
+	\centering
+    \includegraphics[width=0.5\linewidth]{epfl.png}\\[0.25cm] 	% University Logo
+    \textsc{\LARGE École Polytechnique Fédérale de Lausanne}\\ \vspace{\fill}
+    \textbf{\textsc{\fontsize{50}{50}\selectfont DRACO}}\\ \vspace{2em}
+    \textsc{\fontsize{25}{25}\selectfont \textbf{D}ark-matter priors for \textbf{R}econstruction of \textbf{A}strophysical \textbf{CO}smic fields }\\ \vspace{\fill}
+	\textsc{\LARGE Semester Project}\\[0.4cm]
+	\rule{\linewidth}{0.2 mm} \\[0.5 cm]
+	Aaron Dinesh \\[2cm] \today
+
+\end{titlepage}
+
+\restoregeometry
+
+\thispagestyle{numberonly}
+\begin{summary}
+\section*{Abstract}
+This work investigates the use of modern generative machine learning models as fast surrogates for cosmological simulations, with a focus on field-level generation of astrophysical quantities. Using the CAMELS Multifield Dataset, generative models are trained to produce magnetic field strength, gas temperature, and neutral hydrogen density maps conditioned on dark matter density inputs and cosmological parameters. Two classes of generative models are considered, Generative Adversarial Networks and Stochastic Interpolant Models. This study examines their suitability for reproducing complex astrophysical fields by evaluating their generation using both qualitative and quantitative metrics. This work also aims to clarify the tradeoffs between adversarial and iterative generative frameworks in the context of cosmological field generation.
+\end{summary}
+
+\chapter{Introduction}
+\subfile{1-Introduction}
+
+\chapter{Related Works}
+\subfile{2-RelatedWorks}
+
+\chapter{Results}
+\subfile{3-Results}
+
+\chapter{Conclusion}
+\subfile{4-Conclusion}
+
+\clearpage
+\pagestyle{numberonly}
+\printbibliography
+
+\appendix
+\chapter{Appendix}
+\subfile{5-Appendix}
+\end{document}

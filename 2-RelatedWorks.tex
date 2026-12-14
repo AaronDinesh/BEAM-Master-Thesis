@@ -1,0 +1,116 @@
+\section{Generative Modeling In Cosmology}
+As stated before, the use of deep generative models in cosmology has been driven by the high computational costs associated with producing a large number of high fidelity simulation data.
+
+
+\subsubsection{GAN FIELD Level Emulation}
+Early application of generative models in cosmology focused on field level generation using Generative Adversarial Networks. Many of these GAN based approaches adopt a conditional formulations as was outlined in \autoref{fig:GenerativeModeling}. One notable example of this type of field level generation is the ``baryon painting'' paper introduced by \parencite{troster2019}. In this work, a GAN model was trained to map dark matter density fields  to gas temperature and distribution fields produced from hydrodynamical simulations.
+
+More recently GAN models have been used to generate multiple astrophysical fields simultaneously. A paper published by Andrianomena et al. showcased how GAN models can be used to generate multiple astrophysical fields simultaneously. Their work was conditioned only on the astrophysical and cosmologic parameters, but not on any input dark matter map. Their results showed that the generated fields could reproduce similar power spectrum behaviour as compared to the ground truth generations.
+
+Despite these successes, several limitations exist with GAN based models. Training instabilities arising from the adversarial optimization process can lead to non-convergent behaviour while model collapse may reduce the diversity of generated samples. These issues have motivated the exploration of alternative generative models.
+
+\subsubsection{Diffusion and Score Based Models}
+Diffusion and other score based models have been explored as an alternative to GAN approaches. These models define a forward noising profess that gradually noises data into a reference distribution, typically Gaussian and a learned reverse process that progressively denoises samples to generate data. One key advantage of these score based models is their simple and stable training objective, which avoids the adversarial optimization dynamics of GANs and mitigates other issues such a mode collapse. However, one downside to these models is that sample typically requires a large number of sequential denoising steps that must happen sequentially. This iterative process can significantly increase the generation time when compared to GAN models.
+
+\section{Generative Model Theory}
+\subsubsection{GANs and U-Nets}
+GANs are a class of generative models introduced by Goodfellow et al. \parencite{goodfellow2014generativeadversarialnetworks}. A GAN consists of two neural networks that are trained simultaneously, a generator $G_{\theta}$ which maps a sample from a latent distribution $p_{z}(z)$ to the target data distribution $p_{\mathrm{data}}(x)$, and a discriminator $D_{\phi}$, which aims to distinguish between real samples drawn from the target data distribution and generated samples. A simplified system diagram can be found in \autoref{fig:GANDiagram}
+
+\begin{figure}[htpb]
+	\centering
+	\includegraphics[width=\textwidth]{GAN_architecture.png}
+	\caption{System Diagram of GAN Architecture}
+	\label{fig:GANDiagram}
+\end{figure}
+
+The training is formulated as a two player minimax game with the following objective:
+
+\begin{equation}
+    \min_{\theta} \max_{\phi}
+    \; \mathbb{E}_{x \sim p_{\mathrm{data}}} \left[ \log D_\phi(x) \right]
+    + \mathbb{E}_{z \sim p_z} \left[ \log \left( 1 - D_\phi(G_\theta(z)) \right) \right].
+\end{equation}
+
+Through this formulation, the Generator is forced to produce realistic samples to trick the Discriminator, and the Discriminator is forced to become better as distinguishing real and fake samples. At equilibrium, the generator implicitly learns to generate samples that are indistinguishable from the real data.
+
+One issue with this formulation of GAN models is that it is hard to condition the generations as the result only depends on the vector $z$ sampled from the latent distribution. As such new GAN architectures were formulated which allowed the model to learn a family of conditional data distributions $p(x \mid c)$ where $c$ is the conditional variable. The most common architecture used to achieve this are U-Net Convolutional GANs introduced by Ronneberger et al ~\parencite{ronneberger2015unet}.
+
+U-Net style generators consist of an encoder-decoder architecture with skip connections that transfer spatial features from the encoder layers to the decoder layers. A diagram of which can be seen in \autoref{fig:UNet_GAN}. This allows us to create a conditional mapping between an input distribution, a latent space and the target distribution.
+
+\begin{figure}[htpb]
+	\centering
+	\includegraphics[width=\textwidth]{UNet_GAN}
+	\caption{U-Net style conditional GAN}
+	\label{fig:UNet_GAN}
+\end{figure}
+
+\FloatBarrier
+\subsubsection{FiLM Conditioning}
+Feature-wise Linear Modulation (FiLM) is a conditioning mechanism introduced by Perez et al~\parencite{perez2017film} that allows neural networks to adapt their state based on conditioning information. Rather than including the conditioning variables at the input, FiLM applies a feature-wise affine transformation to intermediate activations allowing conditioning variables to influence computation throughout the network.
+
+Given an intermediate feature map $h \in \mathbb{R}^{C \times H \times W}$, FiLM applies a channel-wise affine transformation of the form
+\begin{equation}
+\mathrm{FiLM}(h \mid c) = \gamma(c) \odot h + \beta(c),
+\end{equation}
+where $\gamma(c), \beta(c) \in \mathbb{R}^{C}$ are scale and shift parameters produced by a conditioning network as functions of the conditioning variable $c$, and $\odot$ denotes channel-wise multiplication. The conditioning variable $c$ may represent any auxiliary information, such as cosmological parameters or other physical metadata. The affine parameters are typically broadcast spatially across the feature map.
+
+In the context of the aforementioned U-Net based architectures, FiLM is particularly effective when applied to the skip connections. Since these skip connections transfer spatial information from the encoder layers to the decoder layers, applying the FiLM layer to this information allows for the conditioning variables to guide the generation process at various spatial levels.
+
+\subsubsection{Stochastic Interpolants}
+Stochastic Interpolants (SI) provide a continuous time framework for generative modeling that unifies flow based and diffusion based approaches~\parencite{albergo2025stochasticinterpolantsunifyingframework}. In this framework, generation is viewed as ``transporting'' samples from a base distribution $p_0$ to a target distribution $p_1$ over the finite time interval $t \in [0, 1]$.
+
+The basis of this framework is the Interpolant which is defined as:
+\begin{equation}
+	x_t = I(t, x_0, x_1) + \gamma(t)z
+\end{equation}
+where
+\begin{itemize}
+	\item $I \in C^2([0, 1], C^2(\mathbb{R}^d \times \mathbb{R}^d )^d)$ satisfies the boundary conditions $I(0, x_0, x_1) = x_0$ and $I(1, x_0, x_1) = x_1$ as well as
+	\begin{equation}
+	    \exists C_1 < \infty \text{ such that } \lvert \partial_t I(t, x_0, x_1)\rvert \leq C_1\lvert x_0 - x_1 \rvert \quad \forall(t, x_0, x_1) \in [0, 1] \times \mathbb{R}^d \times \mathbb{R}^d
+	\end{equation}
+
+	\item $\gamma: [0, 1]\rightarrow \mathbb{R}$ satifies $\gamma(0) = \gamma(1) = 0 \quad \forall t \in (0, 1)$ and $\gamma^2 \in C^2([0, 1])$
+
+	\item The pair $(x_0, x_1)$ is drawn from a probability measure $\nu$ that marginalizes on $p_0$ and $p_1$ i.e:
+	\begin{equation}
+		\nu(dx_0, \mathbb{R}^d) = p_0(x_0)dx_0, \quad \nu(\mathbb{R}^d, dx_1) = p_1(x_1)dx_1
+	\end{equation}
+	\item $z$ is a Gaussian random variable independant of $(x_0, x_1)$ i.e.
+	\begin{equation}
+		z \sim \mathcal{N}(0, Id) \quad z \perp (x_0, x_1)
+	\end{equation}
+\end{itemize}
+
+In this work the Interpolant used is defined as
+\begin{equation}
+    x_t = (1-t)x_0 + tx_1 + \sqrt{2t(1-t)} \epsilon,
+\end{equation}
+where $X_0 \sim p_0$ is a sample from the input distribution, $X_1 \sim p_1$ is a data sample, $\epsilon \sim \mathcal{N}(0,I)$ is Gaussian noise. Note any interpolant function can be created that satisfies the conditions listed above. Different choices for the interpolant can recover diffusion or flow based generative models, the details of which are outlined in Section 5 of the Stochastic Interpolant paper \parencite{albergo2025stochasticinterpolantsunifyingframework}.
+
+The training scheme can be derived from the fact that the probability density function $\rho$ of $x_t$, satisfies the forward Fokker-Plank equation:
+\begin{equation}
+	\partial_t\rho + \partial \cdot (b_{F}\rho) = \epsilon(t)\rho, \quad \rho(0)=\rho_0
+\end{equation}
+where the forward drift $b_F$ is defined as:
+\begin{equation}
+	b_F(t, x) = b(t,x) + \epsilon(t)s(t, x), \quad b(t, x) = v(t, x) -\dot{\gamma}(t)\gamma(t)s(t,x)
+\end{equation}
+where $v(t,x)$ is the velocity and $s(t, x)$ is the score. The solution to the forward Fokker-Plank Equation can be found by solving the following SDE
+
+\begin{equation}
+	dX_t^F = b_F(t, X_t^{F})dt + \sqrt{2\epsilon(t)}dW_t
+\end{equation}
+
+Generation happens by integrating this SDE with $X_0^F = x_0$. Often in practice it is better to lean the score and the velocity separately rather than using one neural network to learn $b_F(t, x)$. Once can minimize the following functions to learn the score and the velocity respectively:
+\begin{align}
+	\mathbb{E}\left[\frac{1}{2}\lvert \hat{s}(t, x_t)\rvert^2 + \gamma^{-1}(t)z\cdot\hat{s}(t, x_t)\right] \quad t \in (0, 1) \\
+	\int_{0}^{1}\mathbb{E}\left(\frac{1}{2}\lvert\hat{v}(t, x_t)\rvert^2 - \partial_tI(t, x_0, x_1)\cdot\hat{v}(t, x_t)\right) dt
+\end{align}
+
+A U-Net architecture, similar to that employed for the GAN-based model, was used to learn the velocity and score functions. To enable explicit conditioning on the integration time, a sinusoidal time embedding was incorporated into the network and fused with the input features. Sample generation was performed by numerically integrating the learned dynamics using the Heun integrator over a linear time grid consisting of 3000 integration steps. The choice of step count was arbitrary but performed well in practice. The impact of using fewer integration steps was not explored and is left for future investigation.
+
+\section{Dataset}
+The models developed in this work were trained and evaluated using data from the CAMELS Multifield Dataset \parencite{CAMELS}. The CAMELS Multifield Dataset is a suite of MHD cosmological simulations designed for a variety of applications. It provides a large number of simulated realizations spanning variations in the key $\Lambda$CSM parameters making it well suited for the parameter-conditioned generative modeling task.
+
+Two-dimensional projected dark matter density maps, together with the corresponding simulation parameters, were used as conditional inputs to the generative models. The models were trained to produce three distinct astrophysical fields as outputs: gas temperature, magnetic field strength, and neutral hydrogen density. These target fields were selected due to their markedly different spatial and statistical properties, allowing for an assessment of the models’ ability to reproduce a diverse range of baryonic structures.

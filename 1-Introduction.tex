@@ -1,0 +1,45 @@
+\section{Context}
+The $\Lambda$CDM model is currently the standard model of cosmology as it provides a remarkably accurate description of the large scale evolution of the Universe. The model is mainly characterized by size independent parameters, from which all other parameters can be derived. Some important parameters include the matter density parameter ($\Omega_m$), the amplitude of matter fluctuations ($\sigma_8$) and the Hubble Constant ($H_0$), which together determine the formation and the evolution of large scale cosmic structures.
+
+The values of these parameters are constrained using a variety of cosmological probes, including observations from the cosmic microwave background, large galaxy surveys and weak gravitational lensing. In some cases, individual probes provide tight constraints on the values of the parameters, as is the case for $\Omega_m$. In other cases however, different probes yield non overlapping constraints, as is the case for $H_0$. Both situations are illustrated in \autoref{fig:CosmologicalProbes}. While agreement between probes reinforces the validity of our understanding of physics and cosmology, persistent discrepancies are of particular interest as they can highlight gaps in our understanding or may indicate systematic errors in our measurements.
+
+\begin{figure}[htbp]
+    \centering
+    \begin{subfigure}[c]{0.48\textwidth}
+        \includegraphics[width=\linewidth]{cosmological_probes_agree.png}
+        \caption{Cosmological probes agree on $\Omega_m$}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[c]{0.48\textwidth}
+        \includegraphics[width=\linewidth]{cosmological_probes_disagree.png}
+        \caption{Cosmological probes disagree on $H_0$}
+    \end{subfigure}
+    \caption{Cosmological probes constraining parameters of the $\Lambda$CDM model}
+    \label{fig:CosmologicalProbes}
+\end{figure}
+
+\FloatBarrier
+
+In addition to observational surveys, numerical simulations also play a crucial role in constraining cosmological parameters. By performing sweeps of the parameter space and evolving different initial conditions, large scale N-Body and MagnetoHydroDynamical simulations can be generated and compared against observed cosmic structures. Such comparisons allow for tighter constraints on the parameter values and may help to resolve the discrepancy between different cosmological probes. However, a major limitation of this approach is the substantial computational cost required to perform a high fidelity simulation, which makes large grid based explorations of the parameter space prohibitively expensive.
+
+\section{Motivations}
+The prohibitive cost and need of high fidelity simulations motivate an alternative approach to this problem. Generative machine learning models offer a promising alternative to full simulations by using a neural network to approximate the simulation process at a fraction of the computational cost. These models can also be conditioned on the $\Lambda$CDM parameters or an input Dark Matter map generated from cheap dark matter only simulations. Such a pipeline can be found in \autoref{fig:GenerativeModeling}.
+
+\begin{figure}[htpb]
+    \centering
+    \includegraphics[width=0.75\textwidth]{GenerativeModelling.png}
+    \caption{Common Generative Modeling Pipeline}
+    \label{fig:GenerativeModeling}
+\end{figure}
+
+Generative Adversarial Networks (GANs) were first used as generative models to perform field-level generations. However, they faced a number of challenges, namely, training instability and mode collapse, both of which limit the quality and diversity of generated samples. More recently, diffusion based models have demonstrated improved stability and sample quality, but often quite a large number of de noising steps to generate a simple sample, which limits their usefulness in scenarios where fast generation is needed.
+
+Stochastic Interpolant (SI) models have emerged as a promising alternative to diffusion based models by providing a framework that allows for finite time transport between any two distributions while retaining high sample quality. However, the application of SI models to cosmological field generation remains a relatively new topic and their performance relative to GAN-based approaches is not well understood.
+
+Motivated by these considerations the DRACO project aims to investigate the following research questions:
+
+\begin{invsummary}
+    \item[\textbf{RQ1:}] How can SI models be used to generate astrophysical fields?
+    \newline
+    \item[\textbf{RQ2:}] How do SI models compare to GAN models?
+\end{invsummary}

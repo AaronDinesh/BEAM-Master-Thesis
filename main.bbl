@@ -1,0 +1,546 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{troster2019}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=88db394aac1d9008cf04df2252576be1}{%
+           family={Tröster},
+           familyi={T\bibinitperiod},
+           given={Tilman},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=18cb7dd14a204288733b20247da8933f}{%
+           family={Ferguson},
+           familyi={F\bibinitperiod},
+           given={Cameron},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6127e9fb40395747474c15e263797ca5}{%
+           family={Harnois-Déraps},
+           familyi={H\bibinithyphendelim D\bibinitperiod},
+           given={Joachim},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fc9d9f3911f7931ffe4897b26e69e77d}{%
+           family={McCarthy},
+           familyi={M\bibinitperiod},
+           given={Ian\bibnamedelima G},
+           giveni={I\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press (OUP)}%
+      }
+      \strng{namehash}{2fc169c4a149923a38955f9c6358dadf}
+      \strng{fullhash}{a738e7fecaca99cf75640eb4172b7fa2}
+      \strng{fullhashraw}{a738e7fecaca99cf75640eb4172b7fa2}
+      \strng{bibnamehash}{2fc169c4a149923a38955f9c6358dadf}
+      \strng{authorbibnamehash}{2fc169c4a149923a38955f9c6358dadf}
+      \strng{authornamehash}{2fc169c4a149923a38955f9c6358dadf}
+      \strng{authorfullhash}{a738e7fecaca99cf75640eb4172b7fa2}
+      \strng{authorfullhashraw}{a738e7fecaca99cf75640eb4172b7fa2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1745-3933}
+      \field{journaltitle}{Monthly Notices of the Royal Astronomical Society: Letters}
+      \field{month}{5}
+      \field{number}{1}
+      \field{title}{Painting with baryons: augmenting N-body simulations with gas using deep generative models}
+      \field{volume}{487}
+      \field{year}{2019}
+      \field{pages}{L24\bibrangedash L29}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1093/mnrasl/slz075
+      \endverb
+      \verb{urlraw}
+      \verb http://dx.doi.org/10.1093/mnrasl/slz075
+      \endverb
+      \verb{url}
+      \verb http://dx.doi.org/10.1093/mnrasl/slz075
+      \endverb
+    \endentry
+    \entry{goodfellow2014generativeadversarialnetworks}{misc}{}{}
+      \name{author}{8}{}{%
+        {{un=0,uniquepart=base,hash=d4f74ef4c79f3bb1e51e378184d8850e}{%
+           family={Goodfellow},
+           familyi={G\bibinitperiod},
+           given={Ian\bibnamedelima J.},
+           giveni={I\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a341d25f80a8118cdbb90b272adc8b4f}{%
+           family={Pouget-Abadie},
+           familyi={P\bibinithyphendelim A\bibinitperiod},
+           given={Jean},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9e80f4779b032f68a6106e1424345450}{%
+           family={Mirza},
+           familyi={M\bibinitperiod},
+           given={Mehdi},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=743dd6cdaa6639320289d219d351d7b7}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Bing},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e8151f1b8f85a048cacb34f374ec922b}{%
+           family={Warde-Farley},
+           familyi={W\bibinithyphendelim F\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9ca00ffd7cc35f7cfb8f698aa9239c76}{%
+           family={Ozair},
+           familyi={O\bibinitperiod},
+           given={Sherjil},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ccec1ccd2e1aa86960eb2e872c6b7020}{%
+           family={Courville},
+           familyi={C\bibinitperiod},
+           given={Aaron},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=40a8e4774982146adc2688546f54efb2}{%
+           family={Bengio},
+           familyi={B\bibinitperiod},
+           given={Yoshua},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8b5c7065f4df4f81627df9460343f166}
+      \strng{fullhash}{5afe3eb3246d0b46f32cdc5ff3e9d6b8}
+      \strng{fullhashraw}{5afe3eb3246d0b46f32cdc5ff3e9d6b8}
+      \strng{bibnamehash}{8b5c7065f4df4f81627df9460343f166}
+      \strng{authorbibnamehash}{8b5c7065f4df4f81627df9460343f166}
+      \strng{authornamehash}{8b5c7065f4df4f81627df9460343f166}
+      \strng{authorfullhash}{5afe3eb3246d0b46f32cdc5ff3e9d6b8}
+      \strng{authorfullhashraw}{5afe3eb3246d0b46f32cdc5ff3e9d6b8}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{stat.ML}
+      \field{eprinttype}{arXiv}
+      \field{title}{Generative Adversarial Networks}
+      \field{year}{2014}
+      \verb{eprint}
+      \verb 1406.2661
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/1406.2661
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/1406.2661
+      \endverb
+    \endentry
+    \entry{ronneberger2015unet}{misc}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=8e46da9de9e53ea5d37089897d69cdd9}{%
+           family={Ronneberger},
+           familyi={R\bibinitperiod},
+           given={Olaf},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=168e84ce3582cbc6bac5e2ebc3ef8442}{%
+           family={Fischer},
+           familyi={F\bibinitperiod},
+           given={Philipp},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b452a32296958371572717940f900884}{%
+           family={Brox},
+           familyi={B\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f23ccc5160c62c7866172335b2c76e11}
+      \strng{fullhash}{f23ccc5160c62c7866172335b2c76e11}
+      \strng{fullhashraw}{f23ccc5160c62c7866172335b2c76e11}
+      \strng{bibnamehash}{f23ccc5160c62c7866172335b2c76e11}
+      \strng{authorbibnamehash}{f23ccc5160c62c7866172335b2c76e11}
+      \strng{authornamehash}{f23ccc5160c62c7866172335b2c76e11}
+      \strng{authorfullhash}{f23ccc5160c62c7866172335b2c76e11}
+      \strng{authorfullhashraw}{f23ccc5160c62c7866172335b2c76e11}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{cs.CV}
+      \field{eprinttype}{arXiv}
+      \field{title}{U-Net: Convolutional Networks for Biomedical Image Segmentation}
+      \field{year}{2015}
+      \verb{eprint}
+      \verb 1505.04597
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/1505.04597
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/1505.04597
+      \endverb
+    \endentry
+    \entry{perez2017film}{misc}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=79978685fd7b37606022b06c0f6419a1}{%
+           family={Perez},
+           familyi={P\bibinitperiod},
+           given={Ethan},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c3af936a4e6dd4b0086458a45dfac6da}{%
+           family={Strub},
+           familyi={S\bibinitperiod},
+           given={Florian},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=742551419d9c216e1ae7e6bf61ee348c}{%
+           family={Vries},
+           familyi={V\bibinitperiod},
+           given={Harm},
+           giveni={H\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod},
+           prefixun=0}}%
+        {{un=0,uniquepart=base,hash=1328d3ceef6add8461994fc364c664df}{%
+           family={Dumoulin},
+           familyi={D\bibinitperiod},
+           given={Vincent},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ccec1ccd2e1aa86960eb2e872c6b7020}{%
+           family={Courville},
+           familyi={C\bibinitperiod},
+           given={Aaron},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e27a95b1212beb87546ed77c5ec8b570}
+      \strng{fullhash}{1577c94eaa2667bc6986ff02dfdb1114}
+      \strng{fullhashraw}{1577c94eaa2667bc6986ff02dfdb1114}
+      \strng{bibnamehash}{e27a95b1212beb87546ed77c5ec8b570}
+      \strng{authorbibnamehash}{e27a95b1212beb87546ed77c5ec8b570}
+      \strng{authornamehash}{e27a95b1212beb87546ed77c5ec8b570}
+      \strng{authorfullhash}{1577c94eaa2667bc6986ff02dfdb1114}
+      \strng{authorfullhashraw}{1577c94eaa2667bc6986ff02dfdb1114}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{cs.CV}
+      \field{eprinttype}{arXiv}
+      \field{title}{FiLM: Visual Reasoning with a General Conditioning Layer}
+      \field{year}{2017}
+      \verb{eprint}
+      \verb 1709.07871
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/1709.07871
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/1709.07871
+      \endverb
+    \endentry
+    \entry{albergo2025stochasticinterpolantsunifyingframework}{misc}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=6ffbade5edc0a0f8e567f9106ad0c94e}{%
+           family={Albergo},
+           familyi={A\bibinitperiod},
+           given={Michael\bibnamedelima S.},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=111faf482393a7efd69009d195abda90}{%
+           family={Boffi},
+           familyi={B\bibinitperiod},
+           given={Nicholas\bibnamedelima M.},
+           giveni={N\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3e3d82a14a02cda960c2d71e77f5453c}{%
+           family={Vanden-Eijnden},
+           familyi={V\bibinithyphendelim E\bibinitperiod},
+           given={Eric},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{032a6f5ce1d9b03fc418827c0812ef64}
+      \strng{fullhash}{032a6f5ce1d9b03fc418827c0812ef64}
+      \strng{fullhashraw}{032a6f5ce1d9b03fc418827c0812ef64}
+      \strng{bibnamehash}{032a6f5ce1d9b03fc418827c0812ef64}
+      \strng{authorbibnamehash}{032a6f5ce1d9b03fc418827c0812ef64}
+      \strng{authornamehash}{032a6f5ce1d9b03fc418827c0812ef64}
+      \strng{authorfullhash}{032a6f5ce1d9b03fc418827c0812ef64}
+      \strng{authorfullhashraw}{032a6f5ce1d9b03fc418827c0812ef64}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{cs.LG}
+      \field{eprinttype}{arXiv}
+      \field{title}{Stochastic Interpolants: A Unifying Framework for Flows and Diffusions}
+      \field{year}{2025}
+      \verb{eprint}
+      \verb 2303.08797
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2303.08797
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2303.08797
+      \endverb
+    \endentry
+    \entry{CAMELS}{article}{}{}
+      \name{author}{22}{}{%
+        {{un=0,uniquepart=base,hash=1a4cfdbc9ade02d799167e7959adeff8}{%
+           family={{Villaescusa-Navarro}},
+           familyi={V\bibinitperiod},
+           given={Francisco},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f98e34773f07da3f643cf912ebda392f}{%
+           family={{Anglés-Alcázar}},
+           familyi={A\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c91318360a31c3782dec15bb32a9a305}{%
+           family={{Genel}},
+           familyi={G\bibinitperiod},
+           given={Shy},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=28da91bfaf78ab22ad19a6b9d8fd62e1}{%
+           family={{Spergel}},
+           familyi={S\bibinitperiod},
+           given={David\bibnamedelima N.},
+           giveni={D\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fed5c39dae201b281e8d439da9d4c85f}{%
+           family={{Somerville}},
+           familyi={S\bibinitperiod},
+           given={Rachel\bibnamedelima S.},
+           giveni={R\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=530729db2f1b88e5c034095084ca1f4e}{%
+           family={{Dave}},
+           familyi={D\bibinitperiod},
+           given={Romeel},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d33cbf265c601867102906996581ef38}{%
+           family={{Pillepich}},
+           familyi={P\bibinitperiod},
+           given={Annalisa},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ea49fbd6c94c7c89f99c3f989cc8b15f}{%
+           family={{Hernquist}},
+           familyi={H\bibinitperiod},
+           given={Lars},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8b9909edb91e754e15f2d489182a87df}{%
+           family={{Nelson}},
+           familyi={N\bibinitperiod},
+           given={Dylan},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f62acde05559146e05e6150742d70731}{%
+           family={{Torrey}},
+           familyi={T\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=833b93325f94628d7717003fc51982cb}{%
+           family={{Narayanan}},
+           familyi={N\bibinitperiod},
+           given={Desika},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=07e26844b73cfbeb7f20e73779d321e4}{%
+           family={{Li}},
+           familyi={L\bibinitperiod},
+           given={Yin},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4683b4f1956af5960845f53247d3cd1d}{%
+           family={{Philcox}},
+           familyi={P\bibinitperiod},
+           given={Oliver},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=04619635ca16c2d6545f999713ed3e13}{%
+           family={{La Torre}},
+           familyi={L\bibinitperiod},
+           given={Valentina},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a57def41edcad736bccc5584a6177110}{%
+           family={{Maria Delgado}},
+           familyi={M\bibinitperiod},
+           given={Ana},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3b755f0738ae9e96bfddd2247581347f}{%
+           family={{Ho}},
+           familyi={H\bibinitperiod},
+           given={Shirley},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aceec38bf901dd5b24a76fa49db039cf}{%
+           family={{Hassan}},
+           familyi={H\bibinitperiod},
+           given={Sultan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a435eb884098f9bc9a1e0faf47596b48}{%
+           family={{Burkhart}},
+           familyi={B\bibinitperiod},
+           given={Blakesley},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=56115f802724bb5bfcdb50dfa5a9dc30}{%
+           family={{Wadekar}},
+           familyi={W\bibinitperiod},
+           given={Digvijay},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=76aacf4f3858b51999570dd1b5a4e5f0}{%
+           family={{Battaglia}},
+           familyi={B\bibinitperiod},
+           given={Nicholas},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=886fa792d1a030c3b77680ac7e17f104}{%
+           family={{Contardo}},
+           familyi={C\bibinitperiod},
+           given={Gabriella},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e25ea61c4d9d75f908baaa42d04e8c7b}{%
+           family={{Bryan}},
+           familyi={B\bibinitperiod},
+           given={Greg\bibnamedelima L.},
+           giveni={G\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b362696c82028878fe9028ea6504c598}
+      \strng{fullhash}{37f79b8a74e2750fe1210acce97e51ef}
+      \strng{fullhashraw}{37f79b8a74e2750fe1210acce97e51ef}
+      \strng{bibnamehash}{b362696c82028878fe9028ea6504c598}
+      \strng{authorbibnamehash}{b362696c82028878fe9028ea6504c598}
+      \strng{authornamehash}{b362696c82028878fe9028ea6504c598}
+      \strng{authorfullhash}{37f79b8a74e2750fe1210acce97e51ef}
+      \strng{authorfullhashraw}{37f79b8a74e2750fe1210acce97e51ef}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{71}
+      \field{eprintclass}{astro-ph.CO}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{The Astrophysical Journal}
+      \field{month}{7}
+      \field{number}{1}
+      \field{title}{{The CAMELS Project: Cosmology and Astrophysics with Machine-learning Simulations}}
+      \field{volume}{915}
+      \field{year}{2021}
+      \field{pages}{71}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3847/1538-4357/abf7ba
+      \endverb
+      \verb{eprint}
+      \verb 2010.00619
+      \endverb
+      \keyw{Cosmology,Cosmological parameters from large-scale structure,Galaxy formation,Astrostatistics,343,340,595,1882,Astrophysics - Cosmology and Nongalactic Astrophysics,Astrophysics - Astrophysics of Galaxies,Astrophysics - Instrumentation and Methods for Astrophysics}
+    \endentry
+    \entry{horowitz2025baryonbridgestochasticinterpolantmodel}{misc}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=788c6ea793971ec35632f5dfa0fc3c12}{%
+           family={Horowitz},
+           familyi={H\bibinitperiod},
+           given={Benjamin},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=26a18e2618b1ff9835214f1383a34d75}{%
+           family={Cuesta-Lazaro},
+           familyi={C\bibinithyphendelim L\bibinitperiod},
+           given={Carolina},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d5dc90fade80029549421e7f3ab1aa5d}{%
+           family={Yehia},
+           familyi={Y\bibinitperiod},
+           given={Omar},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e0b517ffb98c0b85ad93ba95d11d6da9}
+      \strng{fullhash}{e0b517ffb98c0b85ad93ba95d11d6da9}
+      \strng{fullhashraw}{e0b517ffb98c0b85ad93ba95d11d6da9}
+      \strng{bibnamehash}{e0b517ffb98c0b85ad93ba95d11d6da9}
+      \strng{authorbibnamehash}{e0b517ffb98c0b85ad93ba95d11d6da9}
+      \strng{authornamehash}{e0b517ffb98c0b85ad93ba95d11d6da9}
+      \strng{authorfullhash}{e0b517ffb98c0b85ad93ba95d11d6da9}
+      \strng{authorfullhashraw}{e0b517ffb98c0b85ad93ba95d11d6da9}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{astro-ph.CO}
+      \field{eprinttype}{arXiv}
+      \field{title}{BaryonBridge: Stochastic Interpolant Model for Fast Hydrodynamical Simulations}
+      \field{year}{2025}
+      \verb{eprint}
+      \verb 2510.19224
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2510.19224
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2510.19224
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
